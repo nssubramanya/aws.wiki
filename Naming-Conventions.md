@@ -7,7 +7,6 @@
 | Target Group |
 | Launch Configuration |
 | Auto Scaling Group |
-
 | Elastic Load Balancer |
 | VPC |
 | Subnet |
